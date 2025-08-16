@@ -23,3 +23,11 @@ Cozinheiros amadores e pessoas que gostariam de aprender novas receitas
 - ## Qual o diferencial do produto em relação a concorrentes ou soluções alternativas?
     1. Recomendação de receitas com base no perfil do usuário
     2. Exportação de receitas em PDF
+
+- ## Colaboradores
+
+Jônatas da Silva Gonçalves - RA: 22.123.095-6
+Kaynã de Deus Ferreira da Silva - RA: 22.123.096-4
+Pedro Henrique da F. do Nascimento - RA: 22.123.099-8
+Vinícius do Nascimento Generoso - RA: 22.123.103-8
+Wallace dos Santos Izidoro - RA: 22.123.104-6

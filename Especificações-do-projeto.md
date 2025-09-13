@@ -51,13 +51,13 @@ O processo utilizado será uma versão modelo de desenvolvimento incremental, on
 
 | Adequação Funcional |     |
 | --- | --- |
-| Eficiência de Desempenho | RNF2: O tempo de resposta do sistema para qualquer requisição deve ser inferior a 2 segundos sob carga normal de até 100 usuários simultâneos.<br><br>RNF3: A página inicial de listagem deve ser carregada em menos de 4 segundos em uma conexão 4G |
-| Compatibilidade | RNF4: O sistema deve ser compatível com as últimas atualizações dos navegadores modernos (Chrome, Edge, Firefox, Safari). |
-| Usabilidade | RNF5: Um usuário deve ser capaz de realizar o cadastro, login e publicação de uma receita em menos de 10 minutos.<br><br>RNF6: O sistema deve fornecer mensagens de erro claras que guiem o usuário a corrigir ações. |
-| Confiabilidade | RNF7: O sistema deve ter disponibilidade mínima de 99,9% durante o mês. |
-| Segurança | RNF8: Todas as senhas devem ser armazenadas com hash criptográfico.<br><br>RNF9: Todas as comunicações entre o cliente e o servidor devem ser criptografadas utilizando o protocolo HTTPS. |
-| Manutenibilidade | RNF10: O código deve ser detalhadamente documentado para facilitar a compreensão de todas as funcionalidades do sistema.<br><br>RNF11: A arquitetura deve ser modular, de forma que a manutenção de uma função não prejudique o funcionamento de outra. |
-| Portabilidade | RNF12: O sistema deve poder ser implantado em servidores Linux e Windows. |
+| Eficiência de Desempenho | RNF1: O tempo de resposta do sistema para qualquer requisição deve ser inferior a 2 segundos sob carga normal de até 100 usuários simultâneos.<br><br>RNF2: A página inicial de listagem deve ser carregada em menos de 4 segundos em uma conexão 4G |
+| Compatibilidade | RNF3: O sistema deve ser compatível com as últimas atualizações dos navegadores modernos (Chrome, Edge, Firefox, Safari). |
+| Usabilidade | RNF4: Um usuário deve ser capaz de realizar o cadastro, login e publicação de uma receita em menos de 10 minutos.<br><br>RNF5: O sistema deve fornecer mensagens de erro claras que guiem o usuário a corrigir ações. |
+| Confiabilidade | RNF6: O sistema deve ter disponibilidade mínima de 99,9% durante o mês. |
+| Segurança | RNF7: Todas as senhas devem ser armazenadas com hash criptográfico.<br><br>RNF8: Todas as comunicações entre o cliente e o servidor devem ser criptografadas utilizando o protocolo HTTPS. |
+| Manutenibilidade | RNF9: O código deve ser detalhadamente documentado para facilitar a compreensão de todas as funcionalidades do sistema.<br><br>RNF10: A arquitetura deve ser modular, de forma que a manutenção de uma função não prejudique o funcionamento de outra. |
+| Portabilidade | RNF11: O sistema deve poder ser implantado em servidores Linux e Windows. |
 
 # 6\. Regras de Negócio
 

@@ -65,6 +65,7 @@ O processo utilizado será uma versão modelo de desenvolvimento incremental, on
 - RN2: Um usuário só pode editar e excluir receitas publicadas por ele mesmo. (RF3)
 - RN3: Receitas devem ter ao menos uma categoria, um título (Mínimo 4 caracteres), 2 ingredientes listados e três instruções de preparo cadastrados (cada um contendo no mínimo 10 caracteres). (RF3)
 - RN4: A média de avaliações de uma receita deve ser calculada automaticamente e exibida. (RF5)
+- RN5: Um usuário autenticado pode fazer apenas uma avaliação em qualquer receita. (RF5)
 
 # 7\. Restrições Técnicas
 

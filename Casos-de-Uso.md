@@ -1,0 +1,2 @@
+# 1\. [Casos de Uso](https://lucid.app/lucidchart/2a03efd0-6a7e-4027-8e75-af9ed7e12441/edit?viewport_loc=-800%2C101%2C4004%2C1471%2C0_0&invitationId=inv_cea4a518-160a-4eb1-a3b3-c0cacac43727):
+<img width="1682" height="2018" alt="UC - CC" src="https://github.com/user-attachments/assets/8549bda1-9e87-404b-995c-4c6e2e02a43e" />

@@ -2,16 +2,16 @@
 
 | **Tipo de Processo** | **Descrição** |
 | --- | --- |
-| Negócio | Cadastrar - W |
+| Negócio | Cadastrar |
 | Negócio | Logar |
-| Negócio | Publicar receita - K |
+| Negócio | Publicar receita |
 | Negócio | Editar receita |
 | Negócio | Excluir receita |
-| Negócio | Visualizar receita - V |
+| Negócio | Visualizar receita |
 | Negócio | Favoritar |
 | Negócio | Exportar receita |
-| Negócio | Visualizar perfis - P |
-| Negócio | Avaliar receita - J |
+| Negócio | Visualizar perfis |
+| Negócio | Avaliar receita |
 
 # Modelagem dos Processos de Negócio
 

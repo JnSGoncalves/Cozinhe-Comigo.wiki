@@ -48,7 +48,7 @@ Cozinheiros amadores e pessoas que gostariam de aprender novas receitas.
   ⚙️ Especificações do Projeto
 </a>
 
-<a href="https://github.com/JnSGoncalves/Cozinhe-Comigo.wiki.git" style="background-color:#28A745;color:white;padding:10px 15px;border-radius:6px;text-decoration:none;font-weight:bold;">
+<a href="https://github.com/JnSGoncalves/Cozinhe-Comigo/wiki/Modelo-de-Dom%C3%ADnio" style="background-color:#28A745;color:white;padding:10px 15px;border-radius:6px;text-decoration:none;font-weight:bold;">
   🚧 Modelo de domínio
 </a>
 
